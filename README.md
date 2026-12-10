@@ -8,7 +8,7 @@ Current weather and a short forecast for any city, straight from the terminal. N
 [![Release](https://img.shields.io/github/v/release/Wolfi-OwO/weather-cli)](https://github.com/Wolfi-OwO/weather-cli/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-orange)
-![Views](https://hits.sh/github.com/Wolfi-OwO/weather-cli.svg?label=views&color=2f6f9f)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/weather-cli.json)
 
 </div>
 
